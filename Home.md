@@ -8,12 +8,10 @@ Welcome to the Ratna-Portfolio-Technical-Projects wiki!
 
 # Table of Contents
 
-- [Introduction](#introduction)
-- [Features](#features)
-- [Installation](#installation)
-- [Usage](#usage)
-- [Contributing](#contributing)
-- [License](#license)
+- [Technical Blogs- Marketing Automation](#marketing-automation)
+- [Technical Blogs- Push Notification](#push-notification)
+- [Website Content](#website-content)
+
 
 ## Introduction
 Some introductory text...
