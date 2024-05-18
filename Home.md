@@ -34,7 +34,7 @@ An analysis of the latest trends in web development that are shaping the industr
 
 ## Case Studies
 
-1. [Sales Prospect Management for a Professional Photographer](https://www.brickworkindia.com/case-studies-details?name=Sales%20Prospect%20Management%20for%20a%20Professional%20Photographer)](# Sales Prospect Management for a Professional Photographer))
+1. [Sales Prospect Management for a Professional Photographer](https://www.brickworkindia.com/case-studies-details?name=Sales%20Prospect%20Management%20for%20a%20Professional%20Photographer)]
 2. [Digital Marketing Campaign for a Startup](#digital-marketing-campaign-for-a-startup)
 3. [Content Strategy for a Tech Blog](#content-strategy-for-a-tech-blog)
 
