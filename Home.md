@@ -1,10 +1,8 @@
-Welcome to the Ratna-Portfolio-Technical-Projects wiki!
-# Blogs- Marketing Automation
-## Blogs -Push Notification
-### Website Content
+# Hi there!Welcome to the Ratna-Portfolio-Technical-Projects wiki
 
 
-# Project Title
+
+# Technical Writing Projects
 
 # Table of Contents
 
