@@ -1,10 +1,10 @@
-# Hi there!Welcome to the Ratna-Portfolio-Technical-Projects wiki
+## Hi there!Welcome to the Ratna-Portfolio-Technical-Projects wiki
 
 
 
-# Technical Writing Projects
+## My Technical Writing Projects
 
-# Table of Contents
+### Table of Contents
 
 - [Technical Blogs- Marketing Automation](#marketing-automation)
 - [Technical Blogs- Push Notification](#push-notification)
