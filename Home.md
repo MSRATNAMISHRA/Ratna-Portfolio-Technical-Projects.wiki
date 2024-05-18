@@ -59,7 +59,7 @@ A detailed case study on developing and implementing a content strategy that boo
 
 ## Website Content Writing
 
-1. [Homepage for a Financial Services Firm](#homepage-for-a-financial-services-firm)
+1. [http://arthritis-medicine.com/ ](#homepage-for-a-financial-services-firm)
 2. [Product Descriptions for an Online Store](#product-descriptions-for-an-online-store)
 3. [About Us Page for a Non-Profit Organization](#about-us-page-for-a-non-profit-organization)
 
