@@ -4,10 +4,14 @@ Welcome to the Ratna-Portfolio-Technical-Projects wiki!
 ### Website Content
 
 
-# Table Of Content
-1.Technical-Blogs
-2.Case-Studies
-3.Website-Content
+# Table of Contents
+
+- [Introduction](#introduction)
+- [Features](#features)
+- [Installation](#installation)
+- [Usage](#usage)
+- [Contributing](#contributing)
+- [License](#license)
 
 
 
