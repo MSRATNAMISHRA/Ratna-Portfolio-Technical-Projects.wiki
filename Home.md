@@ -63,7 +63,7 @@ A detailed case study on developing and implementing a content strategy that boo
 2. [Product Descriptions for an Online Store](#product-descriptions-for-an-online-store)
 3. [About Us Page for a Non-Profit Organization](#about-us-page-for-a-non-profit-organization)
 
-### Homepage for a Financial Services Firm
+### arthritis-medicine.com : In this project, I worked on the development of an ecommerce, health and wellness website using FIGMA design tool. Developed prototypes of content in FIGMA. Also, I did UX research and competitor analysis to create expected outcomes.
 
 *Client*: Finance Co.
 
