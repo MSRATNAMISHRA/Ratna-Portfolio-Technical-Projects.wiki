@@ -10,7 +10,7 @@ Welcome to my portfolio! Here, you'll find a selection of my work across various
 
 ## Blogs
 
-1. [How to Optimize Your Website for SEO](#how-to-optimize-your-website-for-seo)
+1. [Sales Prospect Management for a Professional Photographer](https://www.brickworkindia.com/case-studies-details?name=Sales%20Prospect%20Management%20for%20a%20Professional%20Photographer)](# Sales Prospect Management for a Professional Photographer)
 2. [The Ultimate Guide to Content Marketing](#the-ultimate-guide-to-content-marketing)
 3. [Top 10 Web Development Trends in 2024](#top-10-web-development-trends-in-2024)
 
